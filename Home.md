@@ -1,6 +1,6 @@
 # Welcome to the gma wiki!
 ###  I have two branches, main and my-pages.  Why is the index.md file in my-pages not getting processed into index.html in main?
-> This, https://nicolas-van.github.io/easy-markdown-to-github-pages/, says there is a bunch of stuff that I need to put in _config.yml.
+> This, https://nicolas-van.github.io/easy-markdown-to-github-pages/, says there is a bunch of stuff that I need to put in _config.yml.  Did I do this already in either main or my-pages?
 
 ***
 
