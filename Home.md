@@ -1,5 +1,9 @@
 # Welcome to the gma wiki!
 ###  I have two branches, main and my-pages.  Why is the index.md file in my-pages not getting processed into https://illinifanboy.github.io/gma/?
+
+> This, https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site, says "If you are publishing from a branch and your site has not published automatically, make sure someone with admin permissions and a verified email address has pushed to the publishing source."  Is this what the Pull Request thing is all about?
+
+***
 > https://github.com/illinifanboy/gma/settings/pages says that main is my pages branch.  Lets change that to my-pages.  Still no joy.
 ***
 > This, https://nicolas-van.github.io/easy-markdown-to-github-pages/, says there is a bunch of stuff that I need to put in _config.yml.  Did I do this already in either main or my-pages?  There is no such file in main and only a minimal one in my-pages.  Let's see if nicholas-van knows what he speaks of.  Still no joy.
