@@ -6,7 +6,7 @@
 * How to embed an image file?  Where to store the file?
 
 ###  I have two branches, main and my-pages.  Why is the index.md file in my-pages not getting processed into https://illinifanboy.github.io/gma/?
-> Never mind.  my-pages is now working.  There must been some sort of publishing delay.  Maybe changing the branch did the deal.  Or, it could be because I started editing using steven.tilashalski and not stilashalski.  steven.tilashalski is the admin (I think).  I will settle for Joy!
+> Never mind.  my-pages is now working.  There must been some sort of publishing delay.  Maybe changing the branch did the deal.  Or, it could be because I started editing using steven.tilashalski and not stilashalski.  steven.tilashalski is the admin (I think).  I will settle for Joy!  Some internet content suggests that it takes approximately four minutes for changes to show.
 ***
 > This, https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site, says "If you are publishing from a branch and your site has not published automatically, make sure someone with admin permissions and a verified email address has pushed to the publishing source."  Is this what the Pull Request thing is all about?
 
