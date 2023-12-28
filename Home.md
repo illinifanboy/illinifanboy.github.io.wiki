@@ -1,9 +1,9 @@
 # Welcome to the gma wiki!
 ###  I have two branches, main and my-pages.  Why is the index.md file in my-pages not getting processed into index.html in main?
-> https://github.com/illinifanboy/gma/settings/pages says that main is my pages branch.  Lets change that to my-pages.
+> https://github.com/illinifanboy/gma/settings/pages says that main is my pages branch.  Lets change that to my-pages.  Still no joy.
 ***
-> This, https://nicolas-van.github.io/easy-markdown-to-github-pages/, says there is a bunch of stuff that I need to put in _config.yml.  Did I do this already in either main or my-pages?  There is no such file in main and only a minimal one in my-pages.  Let's see if nicholas-van knows what he speaks of.
+> This, https://nicolas-van.github.io/easy-markdown-to-github-pages/, says there is a bunch of stuff that I need to put in _config.yml.  Did I do this already in either main or my-pages?  There is no such file in main and only a minimal one in my-pages.  Let's see if nicholas-van knows what he speaks of.  Still no joy.
 
 ***
 
-> Do I need to make my-pages the default branch?  How do I do this?  You use https://github.com/illinifanboy/gma/settings.  This did not fix the problem.  Do I need to change it back?  This example, https://github.com/kbroman/simple_site, only has one branch - no main branch.
+> Do I need to make my-pages the default branch?  How do I do this?  You use https://github.com/illinifanboy/gma/settings.  This did not fix the problem.  Do I need to change it back?  This example, https://github.com/kbroman/simple_site, only has one branch - no main branch.  No joy.
