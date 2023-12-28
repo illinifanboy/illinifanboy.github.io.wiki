@@ -1,5 +1,9 @@
 # Welcome to the gma wiki!
 
+### I am still struggling with how long it takes for pages to publish and how to track and debug deployments.  
+> There is some status under the Actions tab at the repository (gma) level.  
+I have seen steps marked 'canceled'.
+
 ### What sort of markdown should I use?  In particular, how do I create links?
 * title:
 * How to specify a layout (e.g. "page" or "default")?
