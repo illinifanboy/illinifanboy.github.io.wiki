@@ -6,6 +6,8 @@
 * Supported Themes: https://pages.github.com/themes/
 * More About Themes: https://tomcam.github.io/least-github-pages/github-pages-jekyll-themes.html
 * https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll
+* Available Emojis: https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
+* Tables: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
 
 ### I am still struggling with how long it takes for pages to publish and how to track and debug deployments.  
 > There is some status under the Actions tab at the repository (gma) level.  
