@@ -2,6 +2,7 @@
 
 ### Why is setting a background image to hard?
 * Some rather involved description of steps: https://stackoverflow.com/questions/54157109/how-to-render-background-image-in-a-page-generated-by-jekyll
+* Details about minama: https://github.com/jekyll/minima
 
 ### Useful Links
 * Advanced Markdown Tricks: https://gist.github.com/DrSensor/b2a674f42933b2ad6db4c6f7934b32a5
