@@ -3,11 +3,21 @@
 ### I am still struggling with how long it takes for pages to publish and how to track and debug deployments.  
 > There is some status under the Actions tab at the repository (gma) level.  
 I have seen steps marked 'canceled'.
+***
+> What are the steps to the process and where is it going wrong?
+1) Make changes.
+2) Press "Commit changes..."
+3) Update commit message and press Commit.
+4) Jump over to Actions.
+5) Look for "pages build and deployment".  Wait for a green checkmark status.
+This time it worked and it did not take four minutes.  Who knows...
+
 
 ### What sort of markdown should I use?  In particular, how do I create links?
 * title:
 * How to specify a layout (e.g. "page" or "default")?
-* How to embed an image file?  Where to store the file?
+* How to embed an image file?  Where to store the file? ![alt text](image url)
+
 
 ###  I have two branches, main and my-pages.  Why is the index.md file in my-pages not getting processed into https://illinifanboy.github.io/gma/?
 > Never mind.  my-pages is now working.  There must been some sort of publishing delay.  Maybe changing the branch did the deal.  Or, it could be because I started editing using steven.tilashalski and not stilashalski.  steven.tilashalski is the admin (I think).  I will settle for Joy!  Some internet content suggests that it takes approximately four minutes for changes to show.
