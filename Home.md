@@ -1,7 +1,7 @@
 # Welcome to the gma wiki!
 
 ### Why is setting a background image to hard?
-* This, https://github.com/orgs/community/discussions/65244, indicates that background-image goes into a css file.
+* Some rather involved description of steps: https://stackoverflow.com/questions/54157109/how-to-render-background-image-in-a-page-generated-by-jekyll
 
 ### Useful Links
 * Advanced Markdown Tricks: https://gist.github.com/DrSensor/b2a674f42933b2ad6db4c6f7934b32a5
