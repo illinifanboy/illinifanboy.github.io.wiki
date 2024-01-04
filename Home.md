@@ -1,5 +1,9 @@
 # Welcome to the gma wiki!
 
+### Maybe working locally is better than mucking everything via web interface.  What to do?
+* Install git using npm: > npm install git
+* Punting (for now?).
+
 ### Why is setting a background image to hard?
 * Some rather involved description of steps: https://stackoverflow.com/questions/54157109/how-to-render-background-image-in-a-page-generated-by-jekyll
 * Details about minama: https://github.com/jekyll/minima
